@@ -1,0 +1,47 @@
+{
+  "scope": "Registered sole controls and calculated treadmill motion, not rendered-foot tracking.",
+  "results": {
+    "near": {
+      "stance_frames": 35,
+      "stance_neighbor_pairs": 28,
+      "max_anchor_height_error_render_px": 0.0,
+      "mean_sole_belt_horizontal_step_error_render_px": 0.29600406314809685,
+      "max_sole_belt_horizontal_step_error_render_px": 1.6072789893210064,
+      "intervals": [
+        5,
+        16,
+        23,
+        34,
+        41,
+        50,
+        55,
+        63,
+        67,
+        75,
+        80,
+        88
+      ]
+    },
+    "far": {
+      "stance_frames": 34,
+      "stance_neighbor_pairs": 28,
+      "max_anchor_height_error_render_px": 0.0,
+      "mean_sole_belt_horizontal_step_error_render_px": 0.2378345400776832,
+      "max_sole_belt_horizontal_step_error_render_px": 1.7946785004797938,
+      "intervals": [
+        7,
+        14,
+        25,
+        32,
+        42,
+        48,
+        56,
+        61,
+        69,
+        73,
+        81,
+        86
+      ]
+    }
+  }
+}

@@ -1,0 +1,158 @@
+/workspace/kiq-motion-study/tools/synfig/usr/bin/synfig: /workspace/kiq-motion-study/tools/synfig/usr/lib/libselinux.so.1: no version information available (required by /lib/x86_64-linux-gnu/libgio-2.0.so.0)
+/workspace/kiq-motion-study/tools/synfig/usr/bin/synfig: /workspace/kiq-motion-study/tools/synfig/usr/lib/libselinux.so.1: no version information available (required by /lib/x86_64-linux-gnu/libmount.so.1)
+mlt_repository_init: no plugins found in "/build/packet/linux-64/mlt-6.6.0/install/lib/mlt"
+synfig(10497) [21:20:06] info: rendering threads 5
+synfig(10497) [21:20:06] info: Loading lyr_std..
+synfig(10497) [21:20:06] info: Loading lyr_freetype..
+synfig(10497) [21:20:06] info: Loading mod_geometry..
+synfig(10497) [21:20:06] info: Loading mod_gradient..
+synfig(10497) [21:20:06] info: Loading mod_particle..
+synfig(10497) [21:20:06] info: Loading mod_example..
+synfig(10497) [21:20:06] info: Loading mod_gif..
+synfig(10497) [21:20:06] info: Loading mod_imagemagick..
+synfig(10497) [21:20:06] info: Loading mod_magickpp..
+synfig(10497) [21:20:06] info: Loading mod_mng..
+/workspace/kiq-motion-study/tools/synfig/usr/bin/synfig: warning: Unable to find module "mod_mng" (file not found)
+synfig(10497) [21:20:06] info: Loading mod_noise..
+synfig(10497) [21:20:06] info: Loading mod_filter..
+synfig(10497) [21:20:06] info: Loading mod_ffmpeg..
+synfig(10497) [21:20:06] info: Loading mod_bmp..
+synfig(10497) [21:20:06] info: Loading mod_dv..
+synfig(10497) [21:20:06] info: Loading mod_png..
+synfig(10497) [21:20:06] info: Loading mod_ppm..
+synfig(10497) [21:20:06] info: Loading mod_openexr..
+/workspace/kiq-motion-study/tools/synfig/usr/bin/synfig: warning: Unable to find module "mod_openexr" (file not found)
+synfig(10497) [21:20:06] info: Loading mod_jpeg..
+synfig(10497) [21:20:06] info: Loading mod_libavcodec..
+synfig(10497) [21:20:06] info: Loading mod_yuv420p..
+synfig(10497) [21:20:06] info: Loading mod_svg..
+synfig(10497) [21:20:06] info: Loading file: /workspace/KIQ-Animation/project/kiq-gym-run.sif
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+valuenodes/valuenode_const.cpp:83 forcing convert to ValueNode_Bone
+synfig(10497) [21:20:07] info: target name not specified - using png
+synfig(10497) [21:20:07] info: 	w: 1080, h: 1920, a: 2, pxaspect: 1.000000, imaspect: 0.562500, span: 9.178780
+synfig(10497) [21:20:07] info: 	tl: [-2.250000,4.000000], br: [2.250000,-4.000000], focus: [0.000000,0.000000]
+
+/workspace/KIQ-Animation/work/frames1080/frame-0000.png: Iteration 0: Frame 2 of 90 (2%). Remaining time: 45s
+/workspace/KIQ-Animation/work/frames1080/frame-0001.png: Iteration 0: Frame 3 of 90 (3%). Remaining time: 57s
+/workspace/KIQ-Animation/work/frames1080/frame-0002.png: Iteration 0: Frame 4 of 90 (4%). Remaining time: 1m 3s
+/workspace/KIQ-Animation/work/frames1080/frame-0003.png: Iteration 0: Frame 5 of 90 (5%). Remaining time: 1m 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0004.png: Iteration 0: Frame 6 of 90 (6%). Remaining time: 1m 8s
+/workspace/KIQ-Animation/work/frames1080/frame-0005.png: Iteration 0: Frame 7 of 90 (7%). Remaining time: 1m 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0006.png: Iteration 0: Frame 8 of 90 (8%). Remaining time: 1m 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0007.png: Iteration 0: Frame 9 of 90 (10%). Remaining time: 1m 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0008.png: Iteration 0: Frame 10 of 90 (11%). Remaining time: 1m 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0009.png: Iteration 0: Frame 11 of 90 (12%). Remaining time: 1m 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0010.png: Iteration 0: Frame 12 of 90 (13%). Remaining time: 1m 8s
+/workspace/KIQ-Animation/work/frames1080/frame-0011.png: Iteration 0: Frame 13 of 90 (14%). Remaining time: 1m 7s
+/workspace/KIQ-Animation/work/frames1080/frame-0012.png: Iteration 0: Frame 14 of 90 (15%). Remaining time: 1m 7s
+/workspace/KIQ-Animation/work/frames1080/frame-0013.png: Iteration 0: Frame 15 of 90 (16%). Remaining time: 1m 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0014.png: Iteration 0: Frame 16 of 90 (17%). Remaining time: 1m 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0015.png: Iteration 0: Frame 17 of 90 (18%). Remaining time: 1m 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0016.png: Iteration 0: Frame 18 of 90 (20%). Remaining time: 1m 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0017.png: Iteration 0: Frame 19 of 90 (21%). Remaining time: 1m 5s
+/workspace/KIQ-Animation/work/frames1080/frame-0018.png: Iteration 0: Frame 20 of 90 (22%). Remaining time: 1m 5s
+/workspace/KIQ-Animation/work/frames1080/frame-0019.png: Iteration 0: Frame 21 of 90 (23%). Remaining time: 1m 4s
+/workspace/KIQ-Animation/work/frames1080/frame-0020.png: Iteration 0: Frame 22 of 90 (24%). Remaining time: 1m 3s
+/workspace/KIQ-Animation/work/frames1080/frame-0021.png: Iteration 0: Frame 23 of 90 (25%). Remaining time: 1m 2s
+/workspace/KIQ-Animation/work/frames1080/frame-0022.png: Iteration 0: Frame 24 of 90 (26%). Remaining time: 1m 1s
+/workspace/KIQ-Animation/work/frames1080/frame-0023.png: Iteration 0: Frame 25 of 90 (27%). Remaining time: 1m 0s
+/workspace/KIQ-Animation/work/frames1080/frame-0024.png: Iteration 0: Frame 26 of 90 (28%). Remaining time: 1m 0s
+/workspace/KIQ-Animation/work/frames1080/frame-0025.png: Iteration 0: Frame 27 of 90 (30%). Remaining time: 59s
+/workspace/KIQ-Animation/work/frames1080/frame-0026.png: Iteration 0: Frame 28 of 90 (31%). Remaining time: 58s
+/workspace/KIQ-Animation/work/frames1080/frame-0027.png: Iteration 0: Frame 29 of 90 (32%). Remaining time: 57s
+/workspace/KIQ-Animation/work/frames1080/frame-0028.png: Iteration 0: Frame 30 of 90 (33%). Remaining time: 56s
+/workspace/KIQ-Animation/work/frames1080/frame-0029.png: Iteration 0: Frame 31 of 90 (34%). Remaining time: 55s
+/workspace/KIQ-Animation/work/frames1080/frame-0030.png: Iteration 0: Frame 32 of 90 (35%). Remaining time: 54s
+/workspace/KIQ-Animation/work/frames1080/frame-0031.png: Iteration 0: Frame 33 of 90 (36%). Remaining time: 54s
+/workspace/KIQ-Animation/work/frames1080/frame-0032.png: Iteration 0: Frame 34 of 90 (37%). Remaining time: 53s
+/workspace/KIQ-Animation/work/frames1080/frame-0033.png: Iteration 0: Frame 35 of 90 (38%). Remaining time: 52s
+/workspace/KIQ-Animation/work/frames1080/frame-0034.png: Iteration 0: Frame 36 of 90 (40%). Remaining time: 51s
+/workspace/KIQ-Animation/work/frames1080/frame-0035.png: Iteration 0: Frame 37 of 90 (41%). Remaining time: 50s
+/workspace/KIQ-Animation/work/frames1080/frame-0036.png: Iteration 0: Frame 38 of 90 (42%). Remaining time: 49s
+/workspace/KIQ-Animation/work/frames1080/frame-0037.png: Iteration 0: Frame 39 of 90 (43%). Remaining time: 48s
+/workspace/KIQ-Animation/work/frames1080/frame-0038.png: Iteration 0: Frame 40 of 90 (44%). Remaining time: 47s
+/workspace/KIQ-Animation/work/frames1080/frame-0039.png: Iteration 0: Frame 41 of 90 (45%). Remaining time: 46s
+/workspace/KIQ-Animation/work/frames1080/frame-0040.png: Iteration 0: Frame 42 of 90 (46%). Remaining time: 45s
+/workspace/KIQ-Animation/work/frames1080/frame-0041.png: Iteration 0: Frame 43 of 90 (47%). Remaining time: 44s
+/workspace/KIQ-Animation/work/frames1080/frame-0042.png: Iteration 0: Frame 44 of 90 (48%). Remaining time: 43s
+/workspace/KIQ-Animation/work/frames1080/frame-0043.png: Iteration 0: Frame 45 of 90 (50%). Remaining time: 42s
+/workspace/KIQ-Animation/work/frames1080/frame-0044.png: Iteration 0: Frame 46 of 90 (51%). Remaining time: 41s
+/workspace/KIQ-Animation/work/frames1080/frame-0045.png: Iteration 0: Frame 47 of 90 (52%). Remaining time: 40s
+/workspace/KIQ-Animation/work/frames1080/frame-0046.png: Iteration 0: Frame 48 of 90 (53%). Remaining time: 40s
+/workspace/KIQ-Animation/work/frames1080/frame-0047.png: Iteration 0: Frame 49 of 90 (54%). Remaining time: 39s
+/workspace/KIQ-Animation/work/frames1080/frame-0048.png: Iteration 0: Frame 50 of 90 (55%). Remaining time: 38s
+/workspace/KIQ-Animation/work/frames1080/frame-0049.png: Iteration 0: Frame 51 of 90 (56%). Remaining time: 37s
+/workspace/KIQ-Animation/work/frames1080/frame-0050.png: Iteration 0: Frame 52 of 90 (57%). Remaining time: 36s
+/workspace/KIQ-Animation/work/frames1080/frame-0051.png: Iteration 0: Frame 53 of 90 (58%). Remaining time: 35s
+/workspace/KIQ-Animation/work/frames1080/frame-0052.png: Iteration 0: Frame 54 of 90 (60%). Remaining time: 34s
+/workspace/KIQ-Animation/work/frames1080/frame-0053.png: Iteration 0: Frame 55 of 90 (61%). Remaining time: 33s
+/workspace/KIQ-Animation/work/frames1080/frame-0054.png: Iteration 0: Frame 56 of 90 (62%). Remaining time: 32s
+/workspace/KIQ-Animation/work/frames1080/frame-0055.png: Iteration 0: Frame 57 of 90 (63%). Remaining time: 31s
+/workspace/KIQ-Animation/work/frames1080/frame-0056.png: Iteration 0: Frame 58 of 90 (64%). Remaining time: 30s
+/workspace/KIQ-Animation/work/frames1080/frame-0057.png: Iteration 0: Frame 59 of 90 (65%). Remaining time: 29s
+/workspace/KIQ-Animation/work/frames1080/frame-0058.png: Iteration 0: Frame 60 of 90 (66%). Remaining time: 28s
+/workspace/KIQ-Animation/work/frames1080/frame-0059.png: Iteration 0: Frame 61 of 90 (67%). Remaining time: 27s
+/workspace/KIQ-Animation/work/frames1080/frame-0060.png: Iteration 0: Frame 62 of 90 (68%). Remaining time: 26s
+/workspace/KIQ-Animation/work/frames1080/frame-0061.png: Iteration 0: Frame 63 of 90 (70%). Remaining time: 25s
+/workspace/KIQ-Animation/work/frames1080/frame-0062.png: Iteration 0: Frame 64 of 90 (71%). Remaining time: 24s
+/workspace/KIQ-Animation/work/frames1080/frame-0063.png: Iteration 0: Frame 65 of 90 (72%). Remaining time: 24s
+/workspace/KIQ-Animation/work/frames1080/frame-0064.png: Iteration 0: Frame 66 of 90 (73%). Remaining time: 23s
+/workspace/KIQ-Animation/work/frames1080/frame-0065.png: Iteration 0: Frame 67 of 90 (74%). Remaining time: 22s
+/workspace/KIQ-Animation/work/frames1080/frame-0066.png: Iteration 0: Frame 68 of 90 (75%). Remaining time: 21s
+/workspace/KIQ-Animation/work/frames1080/frame-0067.png: Iteration 0: Frame 69 of 90 (76%). Remaining time: 20s
+/workspace/KIQ-Animation/work/frames1080/frame-0068.png: Iteration 0: Frame 70 of 90 (77%). Remaining time: 19s
+/workspace/KIQ-Animation/work/frames1080/frame-0069.png: Iteration 0: Frame 71 of 90 (78%). Remaining time: 18s
+/workspace/KIQ-Animation/work/frames1080/frame-0070.png: Iteration 0: Frame 72 of 90 (80%). Remaining time: 17s
+/workspace/KIQ-Animation/work/frames1080/frame-0071.png: Iteration 0: Frame 73 of 90 (81%). Remaining time: 16s
+/workspace/KIQ-Animation/work/frames1080/frame-0072.png: Iteration 0: Frame 74 of 90 (82%). Remaining time: 15s
+/workspace/KIQ-Animation/work/frames1080/frame-0073.png: Iteration 0: Frame 75 of 90 (83%). Remaining time: 14s
+/workspace/KIQ-Animation/work/frames1080/frame-0074.png: Iteration 0: Frame 76 of 90 (84%). Remaining time: 13s
+/workspace/KIQ-Animation/work/frames1080/frame-0075.png: Iteration 0: Frame 77 of 90 (85%). Remaining time: 12s
+/workspace/KIQ-Animation/work/frames1080/frame-0076.png: Iteration 0: Frame 78 of 90 (86%). Remaining time: 11s
+/workspace/KIQ-Animation/work/frames1080/frame-0077.png: Iteration 0: Frame 79 of 90 (87%). Remaining time: 10s
+/workspace/KIQ-Animation/work/frames1080/frame-0078.png: Iteration 0: Frame 80 of 90 (88%). Remaining time: 9s
+/workspace/KIQ-Animation/work/frames1080/frame-0079.png: Iteration 0: Frame 81 of 90 (90%). Remaining time: 8s
+/workspace/KIQ-Animation/work/frames1080/frame-0080.png: Iteration 0: Frame 82 of 90 (91%). Remaining time: 7s
+/workspace/KIQ-Animation/work/frames1080/frame-0081.png: Iteration 0: Frame 83 of 90 (92%). Remaining time: 6s
+/workspace/KIQ-Animation/work/frames1080/frame-0082.png: Iteration 0: Frame 84 of 90 (93%). Remaining time: 5s
+/workspace/KIQ-Animation/work/frames1080/frame-0083.png: Iteration 0: Frame 85 of 90 (94%). Remaining time: 4s
+/workspace/KIQ-Animation/work/frames1080/frame-0084.png: Iteration 0: Frame 86 of 90 (95%). Remaining time: 3s
+/workspace/KIQ-Animation/work/frames1080/frame-0085.png: Iteration 0: Frame 87 of 90 (96%). Remaining time: 2s
+/workspace/KIQ-Animation/work/frames1080/frame-0086.png: Iteration 0: Frame 88 of 90 (97%). Remaining time: 1s
+/workspace/KIQ-Animation/work/frames1080/frame-0087.png: Iteration 0: Frame 89 of 90 (98%). Remaining time: 0s
+/workspace/KIQ-Animation/work/frames1080/frame-0088.png: DONE
