@@ -1,0 +1,10 @@
+/workspace/kiq-cpu-comparison/tools/ebsynth/bin/ebsynth -style /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/inputs/ebsynth-style.png -guide /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/inputs/ebsynth-source-guide.png /workspace/kiq-cpu-comparison/work/target-guides/0000-rgb.png -weight 5.0 -guide /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/inputs/ebsynth-source-edge.png /workspace/kiq-cpu-comparison/work/target-guides/0000-edge.png -weight 0.95 -output /workspace/kiq-cpu-comparison/work/ebsynth-native/0000.png -backend cpu -patchsize 5 -pyramidlevels 4 -searchvoteiters 3 -patchmatchiters 3 -uniformity 1800
+uniformity: 1800
+patchsize: 5
+pyramidlevels: 4
+searchvoteiters: 3
+patchmatchiters: 3
+stopthreshold: 5
+extrapass3x3: no
+backend: cpu
+result was written to /workspace/kiq-cpu-comparison/work/ebsynth-native/0000.png

@@ -1,0 +1,225 @@
+{
+  "interpretation": "Original Synfig video is withheld source motion, not human-animation ground truth. RGB values 0–255.",
+  "indices": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49,
+    51,
+    53,
+    55,
+    57,
+    59,
+    61,
+    63,
+    65,
+    67,
+    69,
+    71,
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    85,
+    87
+  ],
+  "midpoint_scores": {
+    "nearest_left": {
+      "whole": {
+        "mae": 6.876716613769531,
+        "psnr_db": 17.723317969131152
+      },
+      "style_roi": {
+        "mae": 21.166810989379883,
+        "psnr_db": 12.838299232151488
+      },
+      "head_box": {
+        "mae": 42.725242614746094,
+        "psnr_db": 9.627412246179059
+      },
+      "lower_body_box": {
+        "mae": 32.80487060546875,
+        "psnr_db": 11.320209569824705
+      }
+    },
+    "linear_blend": {
+      "whole": {
+        "mae": 6.047070503234863,
+        "psnr_db": 19.75366031530585
+      },
+      "style_roi": {
+        "mae": 18.612024307250977,
+        "psnr_db": 14.868876125532328
+      },
+      "head_box": {
+        "mae": 36.49755096435547,
+        "psnr_db": 11.916455266617499
+      },
+      "lower_body_box": {
+        "mae": 29.34534454345703,
+        "psnr_db": 13.08322203591909
+      }
+    },
+    "rife": {
+      "whole": {
+        "mae": 3.69020938873291,
+        "psnr_db": 22.464150453739876
+      },
+      "style_roi": {
+        "mae": 11.120953559875488,
+        "psnr_db": 17.581983902720093
+      },
+      "head_box": {
+        "mae": 17.262033462524414,
+        "psnr_db": 16.186021990525777
+      },
+      "lower_body_box": {
+        "mae": 20.320215225219727,
+        "psnr_db": 14.78045900711562
+      }
+    },
+    "ebsynth": {
+      "whole": {
+        "mae": 2.298854112625122,
+        "psnr_db": 29.86745113709471
+      },
+      "style_roi": {
+        "mae": 7.082193374633789,
+        "psnr_db": 24.98088747663932
+      },
+      "head_box": {
+        "mae": 7.389222145080566,
+        "psnr_db": 24.544371397088355
+      },
+      "lower_body_box": {
+        "mae": 10.34822940826416,
+        "psnr_db": 22.383019847959545
+      }
+    },
+    "ebsynth_rife": {
+      "whole": {
+        "mae": 4.64456844329834,
+        "psnr_db": 22.340395317892558
+      },
+      "style_roi": {
+        "mae": 14.061434745788574,
+        "psnr_db": 17.458083508512626
+      },
+      "head_box": {
+        "mae": 18.776166915893555,
+        "psnr_db": 16.017702022575516
+      },
+      "lower_body_box": {
+        "mae": 22.53607749938965,
+        "psnr_db": 14.930605161680763
+      }
+    }
+  },
+  "all_frame_scores": {
+    "rife": {
+      "whole": {
+        "mae": 1.8041024208068848,
+        "psnr_db": 25.572048668892748
+      },
+      "style_roi": {
+        "mae": 5.436910629272461,
+        "psnr_db": 20.689882104830485
+      },
+      "head_box": {
+        "mae": 8.439216613769531,
+        "psnr_db": 19.293920035175
+      },
+      "lower_body_box": {
+        "mae": 9.934327125549316,
+        "psnr_db": 17.888356801862955
+      }
+    },
+    "ebsynth": {
+      "whole": {
+        "mae": 2.2880375385284424,
+        "psnr_db": 29.911288944030716
+      },
+      "style_roi": {
+        "mae": 7.048868656158447,
+        "psnr_db": 25.024725411403196
+      },
+      "head_box": {
+        "mae": 7.3551025390625,
+        "psnr_db": 24.570890403507867
+      },
+      "lower_body_box": {
+        "mae": 10.3233060836792,
+        "psnr_db": 22.40209609167671
+      }
+    },
+    "ebsynth_rife": {
+      "whole": {
+        "mae": 3.434830665588379,
+        "psnr_db": 24.725331342451916
+      },
+      "style_roi": {
+        "mae": 10.460942268371582,
+        "psnr_db": 19.84236761668317
+      },
+      "head_box": {
+        "mae": 12.922054290771484,
+        "psnr_db": 18.53746118703056
+      },
+      "lower_body_box": {
+        "mae": 16.281808853149414,
+        "psnr_db": 17.296384582147873
+      }
+    }
+  },
+  "roi_adjacent_differences": {
+    "truth": {
+      "mean_rgb_delta": 21.233959197998047,
+      "p95_rgb_delta": 28.07381248474121,
+      "max_rgb_delta": 30.718294143676758,
+      "identical_adjacent": 0
+    },
+    "rife": {
+      "mean_rgb_delta": 20.169736862182617,
+      "p95_rgb_delta": 26.497936248779297,
+      "max_rgb_delta": 28.679738998413086,
+      "identical_adjacent": 0
+    },
+    "ebsynth": {
+      "mean_rgb_delta": 20.362648010253906,
+      "p95_rgb_delta": 26.920764923095703,
+      "max_rgb_delta": 29.543392181396484,
+      "identical_adjacent": 0
+    },
+    "ebsynth_rife": {
+      "mean_rgb_delta": 19.03109359741211,
+      "p95_rgb_delta": 25.051061630249023,
+      "max_rgb_delta": 26.761112213134766,
+      "identical_adjacent": 0
+    }
+  },
+  "kept_anchor_frames": 46,
+  "ebsynth_exterior_unchanged_preencode": true
+}

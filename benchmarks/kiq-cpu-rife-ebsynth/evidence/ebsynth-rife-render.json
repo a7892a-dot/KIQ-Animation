@@ -1,0 +1,13 @@
+{
+  "wall_s": 9.507382215000689,
+  "cpu_s": 34.639704,
+  "average_cores": 3.64345339407368,
+  "peak_rss_bytes": 384983040,
+  "native_midpoints": 44,
+  "unchanged_anchors": 46,
+  "padded_size": [
+    384,
+    640
+  ],
+  "args": "-g -1 -j 1:3:1 -m rife-v4.6 -n 90"
+}

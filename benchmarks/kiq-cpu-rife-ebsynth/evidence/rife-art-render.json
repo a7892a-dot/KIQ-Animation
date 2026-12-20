@@ -1,0 +1,54 @@
+{
+  "03-running": [
+    {
+      "t": 0.25,
+      "wall_s": 0.32573089099969366,
+      "cpu_s": 0.783928,
+      "average_cores": 2.406673796255748,
+      "peak_rss_bytes": 226488320,
+      "sha256": "3ada271180735ac7387c418a3bf0f2463056fc4a7ef052efbd1045a874a7b2d4"
+    },
+    {
+      "t": 0.5,
+      "wall_s": 0.4323876290000044,
+      "cpu_s": 1.112077,
+      "average_cores": 2.5719445363687514,
+      "peak_rss_bytes": 223735808,
+      "sha256": "bcf623e13c27308286feeb5709ff5b6457f24d5419a40ce2c17c2764eb28e65c"
+    },
+    {
+      "t": 0.75,
+      "wall_s": 0.25812114699874655,
+      "cpu_s": 0.660517,
+      "average_cores": 2.558941828982371,
+      "peak_rss_bytes": 226734080,
+      "sha256": "8b5a01facbf4c0455c4fd95f2a7552bc9e683c06c283869ad2d57f6acd01e8f6"
+    }
+  ],
+  "05-stretching": [
+    {
+      "t": 0.25,
+      "wall_s": 0.3040886959970521,
+      "cpu_s": 0.780651,
+      "average_cores": 2.567181911975997,
+      "peak_rss_bytes": 226750464,
+      "sha256": "d3b3916cb6332604ac7d6c6265ee3e4b220a0d5c447d014364b84b1d5bb7f556"
+    },
+    {
+      "t": 0.5,
+      "wall_s": 0.4159065469975758,
+      "cpu_s": 1.082576,
+      "average_cores": 2.6029308935266893,
+      "peak_rss_bytes": 223997952,
+      "sha256": "dcc719fd18dd4b6c2b928306f9e9ba9386f459fb5d9311d86a32a9cc34ed8bef"
+    },
+    {
+      "t": 0.75,
+      "wall_s": 0.30017171500003315,
+      "cpu_s": 0.747885,
+      "average_cores": 2.4915238932486274,
+      "peak_rss_bytes": 226353152,
+      "sha256": "9c866ac5a2635b14c2832b0e3a0c97b88fd1db6f062126a543a3ba448300a13f"
+    }
+  ]
+}

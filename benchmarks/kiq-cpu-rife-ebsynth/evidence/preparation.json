@@ -1,0 +1,58 @@
+{
+  "wall_s": 6.551008782997087,
+  "decode": {
+    "wall_s": 1.813229239996872,
+    "cpu_s": 4.924843,
+    "average_cores": 2.716061980121441,
+    "peak_rss_bytes": 134385664
+  },
+  "roi": [
+    50,
+    157,
+    307,
+    448
+  ],
+  "full_internal_size": [
+    360,
+    640
+  ],
+  "keyframe_crops": {
+    "01-running": [
+      "01_KIQ_master_treadmill.png",
+      [
+        464,
+        0,
+        1290,
+        911
+      ]
+    ],
+    "03-running": [
+      "03_KIQ_running_pose.png",
+      [
+        479,
+        0,
+        1170,
+        760
+      ]
+    ],
+    "05-stretching": [
+      "05_KIQ_stretching.png",
+      [
+        249,
+        11,
+        1190,
+        1069
+      ]
+    ]
+  },
+  "original_mp4_sha256": "f67b29076b599458fb43aeda00945bf5c16214a99495f3e045fe5d6a33b76d21",
+  "style_paths": [
+    "01-running.png",
+    "03-running.png",
+    "05-stretching.png",
+    "ebsynth-source-edge.png",
+    "ebsynth-source-guide.png",
+    "ebsynth-source-plate.png",
+    "ebsynth-style.png"
+  ]
+}

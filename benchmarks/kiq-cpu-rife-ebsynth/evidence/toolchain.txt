@@ -1,0 +1,29 @@
+KIQ pinned commit
+1f7b8ccddf753363b0e2664a6e4db88756b6e69e
+EbSynth pinned source
+2f5c97c0c21a86bb7334dee61453623e6a3d41c3
+Compiler and dependencies
+g++ (Debian 14.2.0-19) 14.2.0
+#!/bin/sh
+g++ src/ebsynth.cpp src/ebsynth_cpu.cpp src/ebsynth_nocuda.cpp -DNDEBUG -O6 -fopenmp -I"include" -std=c++11 -o bin/ebsynth
+	linux-vdso.so.1 (0x00007f84b4bdc000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f84b45f5000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f84b4505000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x00007f84b44b0000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f84b4483000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f84b428d000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f84b4bde000)
+RIFE and EbSynth artifact SHA-256
+1e2c7ee7fa7daa326542d50622f0afedc80cf6f1858bda411d16385ffa5cdf68  tools/rife-20221029.zip
+5c256556195216ddfca103073b0fd37e33e154c8aa40666775fcae8d6a6580b4  /workspace/kiq-cpu-comparison/tools/rife/rife-ncnn-vulkan-20221029-ubuntu/rife-ncnn-vulkan
+f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958  /workspace/kiq-cpu-comparison/tools/rife/rife-ncnn-vulkan-20221029-ubuntu/rife-v4.6/flownet.bin
+724569596bcd1e7b9fa50455c604777ebed99746d2ef40aa86e31b5725f1053c  /workspace/kiq-cpu-comparison/tools/rife/rife-ncnn-vulkan-20221029-ubuntu/rife-v4.6/flownet.param
+2bb2aa8416d275b036bbaeb2fcb0248d8e91d7ae222005d3bd59605c29077e2a  tools/ebsynth/bin/ebsynth
+Cloud limits and video format
+400000 100000
+34359738368
+Model name:                              AMD EPYC 9V74 80-Core Processor
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+overlay        67586535424 6814978048 57318809600  11% /
+ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+GPU device nodes

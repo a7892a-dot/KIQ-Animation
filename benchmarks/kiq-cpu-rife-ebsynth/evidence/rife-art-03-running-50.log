@@ -1,0 +1,3 @@
+/workspace/kiq-cpu-comparison/tools/rife/rife-ncnn-vulkan-20221029-ubuntu/rife-ncnn-vulkan -g -1 -j 1:3:1 -m /workspace/kiq-cpu-comparison/tools/rife/rife-ncnn-vulkan-20221029-ubuntu/rife-v4.6 -0 /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/inputs/01-running.png -1 /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/inputs/03-running.png -s 0.5 -o /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/evidence/rife-art-03-running-50.png
+vkCreateInstance failed -9
+vkCreateInstance failed -9

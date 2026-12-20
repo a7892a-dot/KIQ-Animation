@@ -1,0 +1,1 @@
+ffmpeg -v error -nostdin -y -framerate 30 -start_number 0 -i /workspace/kiq-cpu-comparison/work/ebsynth/%04d.png -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset fast -crf 18 -profile:v high -level:v 4.1 -threads 4 -pix_fmt yuv420p -movflags +faststart /workspace/kiq-cpu-comparison/repo/benchmarks/kiq-cpu-rife-ebsynth/output/kiq-ebsynth-3s.mp4

@@ -1,0 +1,1 @@
+ffmpeg -v error -nostdin -y -i /workspace/kiq-cpu-comparison/repo/output/kiq-gym-run-3s.mp4 -vf scale=360:640:flags=lanczos -threads 2 -start_number 0 /workspace/kiq-cpu-comparison/work/truth/%04d.png
