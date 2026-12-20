@@ -1,0 +1,1 @@
+01 is the approved master design. 03 is a pose reference only; do not copy its chart badge. 06 is the empty background. All six PNGs are unchanged original generated files. Produce a new 3-second Synfig animation, not a cut from existing video.
