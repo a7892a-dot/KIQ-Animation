@@ -1,0 +1,26 @@
+{
+  "wall_s": 95.27686510200147,
+  "cpu_s": 376.00808600000005,
+  "mean_cores": 3.9464783564977024,
+  "peak_sampled_cores": 4.191463447570132,
+  "peak_rss_bytes": 3027025920,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 145,
+  "settings": {
+    "weights": "/workspace/kiq-gen-cpu/models/sd15.safetensors",
+    "vision_encoder_path": "/workspace/kiq-gen-cpu/models/clip_vision_h.safetensors",
+    "ip_adapter_path": "/workspace/kiq-gen-cpu/models/ip-adapter-plus_sd15.safetensors",
+    "input_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/inputs/reference-ip-square.png",
+    "negative_prompt": "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark",
+    "seed": 154901,
+    "width": 320,
+    "height": 384,
+    "steps": 10,
+    "cfg_scale": 5.8,
+    "method": "dpm++2m",
+    "scheduler": "karras",
+    "prompt": "running with a surprised face, raised eyebrows and open mouth, both arms pumping, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body",
+    "output_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/a/06-surprise.png"
+  }
+}

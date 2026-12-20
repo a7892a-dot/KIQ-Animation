@@ -1,0 +1,51 @@
+/workspace/kiq-gen-cpu/.venv/bin/python /workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/src/openvino_openpose.py --inference
+OpenVINO 2026.5.1-23908-ab249a03430-releases/2026/5.1 available_devices= ['CPU']
+scheduler torch 2.6.0+cpu CUDA available False
+ControlNet residual mapping: [('down_block_0', 0), ('down_block_1', 1), ('down_block_2', 2), ('down_block_3', 3), ('down_block_4', 4), ('down_block_5', 5), ('down_block_6', 6), ('down_block_7', 7), ('down_block_8', 8), ('down_block_9', 9), ('down_block_10', 10), ('down_block_11', 11), ('mid_block_additional_residual', 12)]
+text_encoder
+inputs [('input_ids', '[?,?]', 'i32')]
+outputs [('last_hidden_state', '[?,?,768]', 'f32'), ('pooler_output', '[?,768]', 'f32')]
+text_encoder EXECUTION_DEVICES=['CPU'] compile_s=2.167
+vae_encoder
+inputs [('sample', '[?,?,?,?]', 'f32')]
+outputs [('latent_sample', '[?,4,1..,1..]', 'f32')]
+vae_encoder EXECUTION_DEVICES=['CPU'] compile_s=0.650
+controlnet
+inputs [('sample', '[?,?,?,?]', 'f32'), ('timestep', '[?]', 'f32'), ('encoder_hidden_states', '[?,?,768]', 'f32'), ('controlnet_cond', '[?,3,?,?]', 'f32'), ('conditioning_scale', '[]', 'f64')]
+outputs [('down_block_res_samples', '[?,320,1..,1..]', 'f32'), ('mid_block_res_sample', '[?,320,1..,1..]', 'f32'), ('24549', '[?,320,1..,1..]', 'f32'), ('24551', '[?,320,1..,1..]', 'f32'), ('24553', '[?,640,1..,1..]', 'f32'), ('24555', '[?,640,1..,1..]', 'f32'), ('24557', '[?,640,1..,1..]', 'f32'), ('24559', '[?,1280,1..,1..]', 'f32'), ('24561', '[?,1280,1..,1..]', 'f32'), ('24563', '[?,1280,1..,1..]', 'f32'), ('24565', '[?,1280,1..,1..]', 'f32'), ('24567', '[?,1280,1..,1..]', 'f32'), ('24569', '[?,1280,1..,1..]', 'f32')]
+controlnet EXECUTION_DEVICES=['CPU'] compile_s=11.072
+unet
+inputs [('sample', '[?,?,?,?]', 'f32'), ('timestep', '[?]', 'f32'), ('encoder_hidden_states', '[?,?,768]', 'f32'), ('down_block_0', '[?,320,?,?]', 'f32'), ('down_block_1', '[?,320,?,?]', 'f32'), ('down_block_2', '[?,320,?,?]', 'f32'), ('down_block_3', '[?,320,?,?]', 'f32'), ('down_block_4', '[?,640,?,?]', 'f32'), ('down_block_5', '[?,640,?,?]', 'f32'), ('down_block_6', '[?,640,?,?]', 'f32'), ('down_block_7', '[?,1280,?,?]', 'f32'), ('down_block_8', '[?,1280,?,?]', 'f32'), ('down_block_9', '[?,1280,?,?]', 'f32'), ('down_block_10', '[?,1280,?,?]', 'f32'), ('down_block_11', '[?,1280,?,?]', 'f32'), ('mid_block_additional_residual', '[?,1280,?,?]', 'f32')]
+outputs [('out_sample', '[?,4,8..,8..]', 'f32')]
+unet EXECUTION_DEVICES=['CPU'] compile_s=25.692
+vae_decoder
+inputs [('latent_sample', '[?,?,?,?]', 'f32')]
+outputs [('sample', '[?,3,8..,8..]', 'f32')]
+vae_decoder EXECUTION_DEVICES=['CPU'] compile_s=1.069
+left-plant step 1/8 sigma_t=498 elapsed_s=3.01
+left-plant step 2/8 sigma_t=427 elapsed_s=6.18
+left-plant step 3/8 sigma_t=356 elapsed_s=9.07
+left-plant step 4/8 sigma_t=285 elapsed_s=12.21
+left-plant step 5/8 sigma_t=214 elapsed_s=15.11
+left-plant step 6/8 sigma_t=143 elapsed_s=17.80
+left-plant step 7/8 sigma_t=72 elapsed_s=22.34
+left-plant step 8/8 sigma_t=1 elapsed_s=26.30
+SAVED /workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/b/left-plant.png 31.887548308000987
+right-plant step 1/8 sigma_t=498 elapsed_s=3.14
+right-plant step 2/8 sigma_t=427 elapsed_s=6.10
+right-plant step 3/8 sigma_t=356 elapsed_s=9.40
+right-plant step 4/8 sigma_t=285 elapsed_s=12.63
+right-plant step 5/8 sigma_t=214 elapsed_s=15.79
+right-plant step 6/8 sigma_t=143 elapsed_s=19.32
+right-plant step 7/8 sigma_t=72 elapsed_s=22.68
+right-plant step 8/8 sigma_t=1 elapsed_s=25.42
+SAVED /workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/b/right-plant.png 29.553878220001934
+airborne step 1/8 sigma_t=498 elapsed_s=3.30
+airborne step 2/8 sigma_t=427 elapsed_s=6.34
+airborne step 3/8 sigma_t=356 elapsed_s=9.25
+airborne step 4/8 sigma_t=285 elapsed_s=11.90
+airborne step 5/8 sigma_t=214 elapsed_s=14.59
+airborne step 6/8 sigma_t=143 elapsed_s=17.38
+airborne step 7/8 sigma_t=72 elapsed_s=19.85
+airborne step 8/8 sigma_t=1 elapsed_s=22.24
+SAVED /workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/b/airborne.png 25.253743833000044

@@ -1,0 +1,36 @@
+KIQ input commit
+1f7b8ccddf753363b0e2664a6e4db88756b6e69e
+
+Approved input files
+01_KIQ_master_treadmill.png: OK
+02_KIQ_dumbbells.png: OK
+03_KIQ_running_pose.png: OK
+04_KIQ_cable_row.png: OK
+05_KIQ_stretching.png: OK
+06_empty_treadmill_background.png: OK
+
+Cloud limits
+400000 100000
+34359738368
+Model name:                              AMD EPYC 9V74 80-Core Processor
+
+Physical accelerator device nodes
+
+SD.cpp release / executable
+f5917dd27b6297f65683d1d8aaabf1990dc21e60
+df7bad29e6522d28463ecc6b01dabc3804d671aeb49cf766984cd7f265059299  /workspace/kiq-gen-cpu/tools/sd-master-f5917dd-bin-Linux-Ubuntu-24.04-x86_64.zip
+ff31febdd894467201f95291efca38204ef1d6172ad3e7e11567c7abc8dd9036  /workspace/kiq-gen-cpu/tools/sd-cpu-release/sd-cli
+load_backend: loaded CPU backend from /workspace/kiq-gen-cpu/tools/sd-cpu-release/libggml-cpu-zen4.so
+CPU	AMD EPYC 9V74 80-Core Processor
+
+Pinned Python packages
+openvino==2026.5.1
+torch==2.6.0+cpu
+diffusers==0.32.2
+transformers==4.46.3
+numpy==2.5.5
+pillow==13.0.0
+psutil==7.2.2
+
+FFmpeg
+ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers

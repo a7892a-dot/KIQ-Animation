@@ -1,0 +1,20 @@
+{
+  "ov-openpose/unet/model.onnx": {
+    "bytes": 1724656160,
+    "sha256": "76472685e58e6ec08c9b78eb5e0b8ab7fcdc29d6cde01c65e0a502fd267de0c0",
+    "resumed_prefix_bytes": 226062336,
+    "elapsed_s": 77.18093321599736
+  },
+  "sd15.safetensors": {
+    "bytes": 4265146304,
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "resumed_prefix_bytes": 42577920,
+    "elapsed_s": 176.52597361199878
+  },
+  "clip_vision_h.safetensors": {
+    "bytes": 2528373448,
+    "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+    "resumed_prefix_bytes": 1481326592,
+    "elapsed_s": 184.72601644199676
+  }
+}

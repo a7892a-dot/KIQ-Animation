@@ -1,0 +1,28 @@
+{
+  "wall_s": 168.46881645300164,
+  "cpu_s": 663.0766560000001,
+  "mean_cores": 3.9359014324468826,
+  "peak_sampled_cores": 4.56884647903504,
+  "peak_rss_bytes": 3721781248,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 220,
+  "settings": {
+    "weights": "/workspace/kiq-gen-cpu/models/sd15.safetensors",
+    "model_path": "/workspace/kiq-gen-cpu/models/mm_sd15_v3.safetensors",
+    "input_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/inputs/reference-01.png",
+    "output_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/c/kiq-animatediff-native.avi",
+    "prompt": "the same cute blue cartoon mascot runs briskly on a treadmill, jogging with alternating feet and swinging arms, fixed camera, preserve clothes and character design",
+    "negative_prompt": "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark",
+    "seed": 154901,
+    "width": 256,
+    "height": 320,
+    "frames": 4,
+    "fps": 8,
+    "steps": 6,
+    "cfg_scale": 6.0,
+    "method": "euler",
+    "scheduler": "karras",
+    "strength": 0.65
+  }
+}

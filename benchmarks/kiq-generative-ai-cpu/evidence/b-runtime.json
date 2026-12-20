@@ -1,0 +1,38 @@
+{
+  "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+  "device": "CPU",
+  "openvino_config": {
+    "INFERENCE_NUM_THREADS": 4,
+    "NUM_STREAMS": 1,
+    "PERFORMANCE_HINT": "LATENCY",
+    "INFERENCE_PRECISION_HINT": "bf16"
+  },
+  "cpu_compilation_s": 49.50270966599783,
+  "added_pose_strength": 0.85,
+  "source_denoise_strength": 0.6,
+  "seed": 154901,
+  "prompt": "a cartoon cyan pear shaped alien mascot with big and small eyes, yellow dot cheeks, yellow ball antenna, blue striped headband, blue track jacket and blue sneakers, full body running with alternating legs on a treadmill, clean ink outlines, sunny gym",
+  "negative": "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark",
+  "requested_steps": 14,
+  "cfg": 6.2,
+  "results": [
+    {
+      "pose": "left-plant",
+      "file": "left-plant.png",
+      "wall_s": 31.887548308000987,
+      "diffusion_steps": 8
+    },
+    {
+      "pose": "right-plant",
+      "file": "right-plant.png",
+      "wall_s": 29.553878220001934,
+      "diffusion_steps": 8
+    },
+    {
+      "pose": "airborne",
+      "file": "airborne.png",
+      "wall_s": 25.253743833000044,
+      "diffusion_steps": 8
+    }
+  ]
+}

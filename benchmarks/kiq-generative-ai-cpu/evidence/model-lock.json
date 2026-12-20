@@ -1,0 +1,102 @@
+{
+  "models": {
+    "sd15.safetensors": {
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors?download=true",
+      "size": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+      "upstream_license": "creativeml-openrail-m"
+    },
+    "clip_vision_h.safetensors": {
+      "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/image_encoder/model.safetensors?download=true",
+      "size": 2528373448,
+      "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+      "upstream_license": "apache-2.0"
+    },
+    "ip-adapter-plus_sd15.safetensors": {
+      "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/ip-adapter-plus_sd15.safetensors?download=true",
+      "size": 98183288,
+      "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996",
+      "upstream_license": "apache-2.0"
+    },
+    "mm_sd15_v3.safetensors": {
+      "url": "https://huggingface.co/conrevo/AnimateDiff-A1111/resolve/aa4a0ef5bd366a0ec898e7a64b6fc0f612e37444/motion_module/mm_sd15_v3.safetensors?download=true",
+      "size": 836618008,
+      "sha256": "a8ca0eadb18c6ad6652bca344a458f31780901a87f765bf95a81ef9c5be55f29",
+      "upstream_license": null
+    },
+    "ov-openpose/unet/model.onnx": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/unet/model.onnx?download=true",
+      "size": 1724656160,
+      "sha256": "76472685e58e6ec08c9b78eb5e0b8ab7fcdc29d6cde01c65e0a502fd267de0c0",
+      "upstream_license": null
+    },
+    "ov-openpose/controlnet/model.onnx": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/controlnet/model.onnx?download=true",
+      "size": 728929617,
+      "sha256": "aeec86e47fdb5ec767426934cd5fe40035c2a7216858894ee82b2561cbc1de9b",
+      "upstream_license": null
+    },
+    "ov-openpose/text_encoder/model.onnx": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/text_encoder/model.onnx?download=true",
+      "size": 246519878,
+      "sha256": "9c66a0cf951ced6db360061bfe5077829b9dda1b331784fd55abd116712b22fa",
+      "upstream_license": null
+    },
+    "ov-openpose/vae_decoder/model.onnx": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/vae_decoder/model.onnx?download=true",
+      "size": 99129787,
+      "sha256": "cc43e6ee279291c7deb736dea60308435d83831ce9b5cdcfc35f17c8f113dbd1",
+      "upstream_license": null
+    },
+    "ov-openpose/vae_encoder/model.onnx": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/vae_encoder/model.onnx?download=true",
+      "size": 136760235,
+      "sha256": "9c7f8fd688b81c56060a4f3b210913ac7374303659759eb155cc6af68a1f4b49",
+      "upstream_license": null
+    },
+    "ov-openpose/tokenizer/merges.txt": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/tokenizer/merges.txt?download=true",
+      "size": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "upstream_license": null
+    },
+    "ov-openpose/tokenizer/vocab.json": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/tokenizer/vocab.json?download=true",
+      "size": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "upstream_license": null
+    },
+    "ov-openpose/tokenizer/tokenizer_config.json": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/tokenizer/tokenizer_config.json?download=true",
+      "size": 765,
+      "sha256": "47c69084af647bc277b858faaa9871175a95eb4d36cd98a6d04039305613ceff",
+      "upstream_license": null
+    },
+    "ov-openpose/tokenizer/special_tokens_map.json": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/tokenizer/special_tokens_map.json?download=true",
+      "size": 133,
+      "sha256": "92e1e31d71a7f63cd75b4dfa1469377bd2cd6b8292cf70b3ff5b7082b0edc1c9",
+      "upstream_license": null
+    },
+    "ov-openpose/tokenizer/added_tokens.json": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/tokenizer/added_tokens.json?download=true",
+      "size": 57,
+      "sha256": "f15dcce81e6ea6e4a956e51d385a8d2c86faee64d0b42657d15d5d2f8e20cc7b",
+      "upstream_license": null
+    },
+    "ov-openpose/scheduler/scheduler_config.json": {
+      "url": "https://huggingface.co/jdp8/stable-diffusion-1-5-openpose-v11p-onnx/resolve/22abc46c62b073fd1a46a996cc521570ac7818c5/scheduler/scheduler_config.json?download=true",
+      "size": 374,
+      "sha256": "559f1d17adb878e68d18299a21c91efc7d2b3c05c8c5f9c478447c792c64ef50",
+      "upstream_license": null
+    }
+  },
+  "sd_cpp_release": {
+    "tag": "master-1278-f5917dd",
+    "commit": "f5917dd27b6297f65683d1d8aaabf1990dc21e60",
+    "filename": "sd-master-f5917dd-bin-Linux-Ubuntu-24.04-x86_64.zip",
+    "size": 35489846,
+    "sha256": "df7bad29e6522d28463ecc6b01dabc3804d671aeb49cf766984cd7f265059299",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1278-f5917dd/sd-master-f5917dd-bin-Linux-Ubuntu-24.04-x86_64.zip"
+  }
+}

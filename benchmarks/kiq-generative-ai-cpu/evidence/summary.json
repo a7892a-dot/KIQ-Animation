@@ -1,0 +1,239 @@
+{
+  "host_cpu_quota_cores": 4,
+  "host_memory_quota_bytes": 34359738368,
+  "process_sample_interval_s": 0.25,
+  "unique_model_files_bytes": 10665902635,
+  "started_epoch_utc": 1797804126,
+  "elapsed_until_local_evidence_verification_s": 1543.222739458084,
+  "methods": {
+    "a": {
+      "process_wall_s": 668.7053917220001,
+      "process_cpu_s": 2626.541137,
+      "mean_cores": 3.9278001486369476,
+      "peak_sampled_cores": 4.6135534122707575,
+      "peak_rss_bytes": 3093282816,
+      "return_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "timed_out": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "runs": [
+        {
+          "process_wall_s": 122.18707419099883,
+          "process_cpu_s": 478.083142,
+          "mean_cores": 3.9127145417417566,
+          "peak_sampled_cores": 4.235939607189156,
+          "peak_rss_bytes": 3062624256,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-01-start"
+        },
+        {
+          "process_wall_s": 117.55319219000012,
+          "process_cpu_s": 460.755742,
+          "mean_cores": 3.9195510850550517,
+          "peak_sampled_cores": 4.490104819264805,
+          "peak_rss_bytes": 3025596416,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-02-left-plant"
+        },
+        {
+          "process_wall_s": 111.26718800399976,
+          "process_cpu_s": 436.435122,
+          "mean_cores": 3.9224063250732217,
+          "peak_sampled_cores": 4.6135534122707575,
+          "peak_rss_bytes": 3081822208,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-03-right-plant"
+        },
+        {
+          "process_wall_s": 114.6508495679991,
+          "process_cpu_s": 452.669131,
+          "mean_cores": 3.9482405294478276,
+          "peak_sampled_cores": 4.59976588462235,
+          "peak_rss_bytes": 3034406912,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-04-airborne"
+        },
+        {
+          "process_wall_s": 107.77022266700078,
+          "process_cpu_s": 422.58991399999996,
+          "mean_cores": 3.9212122193136834,
+          "peak_sampled_cores": 4.146677350935923,
+          "peak_rss_bytes": 3093282816,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-05-accelerate"
+        },
+        {
+          "process_wall_s": 95.27686510200147,
+          "process_cpu_s": 376.00808600000005,
+          "mean_cores": 3.9464783564977024,
+          "peak_sampled_cores": 4.191463447570132,
+          "peak_rss_bytes": 3027025920,
+          "return_codes": [
+            0
+          ],
+          "timed_out": [
+            false
+          ],
+          "name": "a-06-surprise"
+        }
+      ],
+      "png_files": [
+        "01-start.png",
+        "02-left-plant.png",
+        "03-right-plant.png",
+        "04-airborne.png",
+        "05-accelerate.png",
+        "06-surprise.png"
+      ],
+      "model_files_bytes": 6891703040
+    },
+    "b": {
+      "process_wall_s": 146.4472457740012,
+      "process_cpu_s": 296.704168,
+      "mean_cores": 2.02601398498048,
+      "peak_sampled_cores": 3.035952795601674,
+      "peak_rss_bytes": 12220973056,
+      "return_codes": [
+        0
+      ],
+      "timed_out": [
+        false
+      ],
+      "pose_timings": [
+        {
+          "pose": "left-plant",
+          "file": "left-plant.png",
+          "wall_s": 31.887548308000987,
+          "diffusion_steps": 8
+        },
+        {
+          "pose": "right-plant",
+          "file": "right-plant.png",
+          "wall_s": 29.553878220001934,
+          "diffusion_steps": 8
+        },
+        {
+          "pose": "airborne",
+          "file": "airborne.png",
+          "wall_s": 25.253743833000044,
+          "diffusion_steps": 8
+        }
+      ],
+      "model_files_bytes": 2937581587
+    },
+    "c": {
+      "process_wall_s": 168.46881645300164,
+      "process_cpu_s": 663.0766560000001,
+      "mean_cores": 3.9359014324468826,
+      "peak_sampled_cores": 4.56884647903504,
+      "peak_rss_bytes": 3721781248,
+      "return_codes": [
+        0
+      ],
+      "timed_out": [
+        false
+      ],
+      "frames": 4,
+      "model_files_bytes": 5101764312
+    }
+  },
+  "local_weight_verification": {
+    "sd15.safetensors": {
+      "bytes": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa"
+    },
+    "clip_vision_h.safetensors": {
+      "bytes": 2528373448,
+      "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030"
+    },
+    "ip-adapter-plus_sd15.safetensors": {
+      "bytes": 98183288,
+      "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996"
+    },
+    "mm_sd15_v3.safetensors": {
+      "bytes": 836618008,
+      "sha256": "a8ca0eadb18c6ad6652bca344a458f31780901a87f765bf95a81ef9c5be55f29"
+    },
+    "ov-openpose/unet/model.onnx": {
+      "bytes": 1724656160,
+      "sha256": "76472685e58e6ec08c9b78eb5e0b8ab7fcdc29d6cde01c65e0a502fd267de0c0"
+    },
+    "ov-openpose/controlnet/model.onnx": {
+      "bytes": 728929617,
+      "sha256": "aeec86e47fdb5ec767426934cd5fe40035c2a7216858894ee82b2561cbc1de9b"
+    },
+    "ov-openpose/text_encoder/model.onnx": {
+      "bytes": 246519878,
+      "sha256": "9c66a0cf951ced6db360061bfe5077829b9dda1b331784fd55abd116712b22fa"
+    },
+    "ov-openpose/vae_decoder/model.onnx": {
+      "bytes": 99129787,
+      "sha256": "cc43e6ee279291c7deb736dea60308435d83831ce9b5cdcfc35f17c8f113dbd1"
+    },
+    "ov-openpose/vae_encoder/model.onnx": {
+      "bytes": 136760235,
+      "sha256": "9c7f8fd688b81c56060a4f3b210913ac7374303659759eb155cc6af68a1f4b49"
+    },
+    "ov-openpose/tokenizer/merges.txt": {
+      "bytes": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    "ov-openpose/tokenizer/vocab.json": {
+      "bytes": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+    },
+    "ov-openpose/tokenizer/tokenizer_config.json": {
+      "bytes": 765,
+      "sha256": "47c69084af647bc277b858faaa9871175a95eb4d36cd98a6d04039305613ceff"
+    },
+    "ov-openpose/tokenizer/special_tokens_map.json": {
+      "bytes": 133,
+      "sha256": "92e1e31d71a7f63cd75b4dfa1469377bd2cd6b8292cf70b3ff5b7082b0edc1c9"
+    },
+    "ov-openpose/tokenizer/added_tokens.json": {
+      "bytes": 57,
+      "sha256": "f15dcce81e6ea6e4a956e51d385a8d2c86faee64d0b42657d15d5d2f8e20cc7b"
+    },
+    "ov-openpose/scheduler/scheduler_config.json": {
+      "bytes": 374,
+      "sha256": "559f1d17adb878e68d18299a21c91efc7d2b3c05c8c5f9c478447c792c64ef50"
+    }
+  }
+}

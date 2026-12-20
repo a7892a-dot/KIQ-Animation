@@ -1,0 +1,114 @@
+/workspace/kiq-gen-cpu/tools/sd-cpu-release/sd-cli -M dgl --script /workspace/kiq-gen-cpu/work/dgl/c-animatediff.dgl --backend cpu --params-backend cpu -t 4 --verbose
+load_backend: loaded CPU backend from /workspace/kiq-gen-cpu/tools/sd-cpu-release/libggml-cpu-zen4.so
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] Detected model family: SD 1.x (sd15.safetensors) --- component_sources.cpp:66
+[V] Initializing backend: CPU --- ggml_extend_backend.cpp:562
+[I] loading 1/1145 tensors from /workspace/kiq-gen-cpu/models/sd15.safetensors --- model_loader.cpp:1256
+
+  |##################################################| 1/1 -   0.38MB/s
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] loaded alphas_cumprod from model file --- dit.cpp:138
+[V] unet: in_channels = 4, out_channels = 4, model_channels = 320, time_embed_dim = 1280, context_dim = 768, adm_in_channels = 2816, num_res_blocks = 2, tiny_unet = false --- unet.hpp:132
+[I] flash attention auto: CPU -> on (CPU) --- flash_attn.cpp:74
+[I] conv2d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] conv3d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] Diffusion model weights: 2155.33 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/mm_sd15_v3.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] AnimateDiff weights: 800.63 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] Conditioner model weights: 469.44 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[V] vae decoder: ch = 128 --- auto_encoder_kl.hpp:529
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:513
+[V] auto-fit plan: 4 models, 5 phases, 31910.11 MiB RAM for weights --- run_plan.cpp:76
+[V]   load_unet: 2155.33 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   animatediff::load: 800.63 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   load_text_encoder: 469.44 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   load_vae: 159.68 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   phase vae_to_unet_latents: load_vae --- run_plan.cpp:97
+[V]   phase predictor: load_text_encoder --- run_plan.cpp:97
+[V]   phase predictor: load_text_encoder --- run_plan.cpp:97
+[V]   phase sample: load_unet, animatediff::load --- run_plan.cpp:97
+[V]   phase vae_decode: load_vae --- run_plan.cpp:97
+[V] vae build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:693
+[I] loading 108/1145 tensors from /workspace/kiq-gen-cpu/models/sd15.safetensors --- model_loader.cpp:1256
+
+  |####                                              |   8/108 -   0.00MB/s
+  |##################################################| 108/108 - 651.62MB/s
+[I] loading tensors completed, taking 0.20s (read: 0.04s, memcpy: 0.00s, convert: 0.03s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] weight residency prepared params backend buffers ( 65.22 MB, 108 tensors, 1 blocks, RAM) on CPU --- residency.cpp:397
+[V] model prefetch: queued 469.44 MiB in 1 batch for phase 2 (15903.02 MiB budget) --- prefetcher.cpp:186
+[V] vae compute buffer size: 265.16 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 265.16 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] vae_encode completed in 5.78 s --- executor.cpp:22
+[V] parse 'the same cute blue cartoon mascot runs briskly on a treadmill, jogging with alternating feet and swinging arms, fixed camera, preserve clothes and character design' to [['the same cute blue cartoon mascot runs briskly on a treadmill, jogging with alternating feet and swinging arms, fixed camera, preserve clothes and character design', 1], ] --- conditioner.hpp:260
+[V] split prompt "the same cute blue cartoon mascot runs briskly on a treadmill, jogging with alternating feet and swinging arms, fixed camera, preserve clothes and character design" to 31 tokens ["the</w>", "same</w>", "cute</w>", "blue</w>", "cartoon</w>", "mascot</w>", "runs</w>", "bri", "sk", "ly</w>", "on</w>", "a</w>", "treadmill</w>", ",</w>", "jogging</w>", "with</w>", "altern", "ating</w>", "feet</w>", "and</w>", "swinging</w>", "arms</w>", ",</w>", "fixed</w>", "camera</w>", ",</w>", "preserve</w>", "clothes</w>", "and</w>", "character</w>", "design</w>", ] --- bpe_tokenizer.cpp:245
+[V] clip build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 2 summary: queued 469.44 MiB, completed 469.44 MiB, incomplete 0.00 MiB --- prefetcher.cpp:210
+[V] model prefetch: queued 2155.33 MiB in 16 batches for phase 4 (15637.51 MiB budget) --- prefetcher.cpp:186
+[V] clip compute buffer size: 1.42 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] conditioning cache stored (1/4) --- conditioning_cache.h:131
+[V] free compute buffer: 1.42 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_prompt completed in 263.55 ms --- executor.cpp:22
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[V] parse 'duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark' to [['duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark', 1], ] --- conditioner.hpp:260
+[V] split prompt "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark" to 23 tokens ["duplic", "ate</w>", "mascot</w>", ",</w>", "two</w>", "anten", "nae</w>", ",</w>", "extra</w>", "limbs</w>", ",</w>", "missing</w>", "legs</w>", ",</w>", "realistic</w>", "human</w>", ",</w>", "blurry</w>", ",</w>", "text</w>", ",</w>", "water", "mark</w>", ] --- bpe_tokenizer.cpp:245
+[V] clip compute buffer size: 1.42 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] conditioning cache stored (2/4) --- conditioning_cache.h:131
+[V] free compute buffer: 1.42 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_prompt completed in 181.26 ms --- executor.cpp:22
+[I] get_sigmas with Karras scheduler --- denoiser.hpp:1135
+[I] sampling started: method=euler, steps=4 --- sampling.cpp:59
+[V] unet build cached graph cut plan done (taking 5 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 4 summary: queued 2155.33 MiB, completed 248.00 MiB, incomplete 1907.33 MiB --- prefetcher.cpp:210
+[I] loading 432/1145 tensors from /workspace/kiq-gen-cpu/models/sd15.safetensors --- model_loader.cpp:1256
+
+  |#                                                 |   2/432 -   0.00MB/s
+  |###                                               |  23/432 -   1.90GB/s
+  |######                                            |  46/432 -   1.40GB/s
+  |#######                                           |  56/432 -   1.12GB/s
+  |########                                          |  66/432 - 941.18MB/s
+  |#########                                         |  74/432 - 820.73MB/s
+  |###################                               | 158/432 - 875.80MB/s
+  |#####################                             | 181/432 - 1021.19MB/s
+  |##########################                        | 218/432 -   1.03GB/s
+  |#############################                     | 244/432 -   1.01GB/s
+  |#################################                 | 284/432 -   1.11GB/s
+  |##############################################    | 396/432 -   1.16GB/s
+  |##################################################| 432/432 -   1.09GB/s
+[I] loading tensors completed, taking 2.42s (read: 0.80s, memcpy: 0.00s, convert: 1.07s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[I] loading 560/560 tensors from /workspace/kiq-gen-cpu/models/mm_sd15_v3.safetensors --- model_loader.cpp:1256
+
+  |#                                                 |   2/560 -   0.00MB/s
+  |######################                            | 241/560 -   1.48GB/s
+  |###########################                       | 299/560 -   1.12GB/s
+  |################################                  | 350/560 - 947.49MB/s
+  |#####################################             | 414/560 - 871.45MB/s
+  |##################################################| 560/560 - 792.23MB/s
+[I] loading tensors completed, taking 1.01s (read: 0.90s, memcpy: 0.00s, convert: 0.01s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] weight residency prepared params backend buffers (2583.96 MB, 992 tensors, 2 blocks, RAM) on CPU --- residency.cpp:397
+[V] model prefetch: queued 94.47 MiB in 1 batch for phase 5 (14413.09 MiB budget) --- prefetcher.cpp:186
+[V] unet compute buffer size: 160.03 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+
+  |============>                                     | 1/4 -  32.22s/it - ETA 01:36
+  |=========================>                        | 2/4 -  24.81s/it - ETA 00:57
+  |=====================================>            | 3/4 -  25.21s/it - ETA 00:27
+  |==================================================| 4/4 -  25.40s/it
+[V] free compute buffer: 160.03 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] sample completed in 107.66 s --- executor.cpp:22
+[V] vae build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 5 summary: queued 94.47 MiB, completed 94.47 MiB, incomplete 0.00 MiB --- prefetcher.cpp:210
+[V] vae compute buffer size: 520.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 520.02 MB(RAM) on CPU --- compute_workspace.cpp:400
+[V] vae compute buffer size: 520.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 520.02 MB(RAM) on CPU --- compute_workspace.cpp:400
+[V] vae compute buffer size: 520.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 520.02 MB(RAM) on CPU --- compute_workspace.cpp:400
+[V] vae compute buffer size: 520.02 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 520.02 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] vae_decode completed in 54.01 s --- executor.cpp:22
+[I] DGL execution completed in 168.43 s --- executor.cpp:22
+[I] output_path: /workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/c/kiq-animatediff-native.avi --- dgl.cpp:383
+[V] Result: dict, tensors: 1 --- dgl.cpp:387
+[V]   output_path --- dgl.cpp:389

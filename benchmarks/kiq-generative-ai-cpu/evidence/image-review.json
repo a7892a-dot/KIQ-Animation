@@ -1,0 +1,198 @@
+{
+  "note": "Pixel differences measure change, not identity, posture accuracy, or natural motion.",
+  "a": [
+    {
+      "name": "01-start.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "8fbfac77845293f9deedf56188e41e8aefa4634672cf81e1de70b1665cec958b",
+      "mae_against_reference": 110.6353530883789,
+      "mae_against_previous": null
+    },
+    {
+      "name": "02-left-plant.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "e6312503839c129bf16fd794cf72fe5cd62d7b5bf8c021c17de9bf04c411c5b4",
+      "mae_against_reference": 109.3979263305664,
+      "mae_against_previous": 54.328060150146484
+    },
+    {
+      "name": "03-right-plant.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "d4688170ad3b14594e3a660927eb5fd27d9fa11029431ed308e68c6724da0e30",
+      "mae_against_reference": 109.39277648925781,
+      "mae_against_previous": 21.52326202392578
+    },
+    {
+      "name": "04-airborne.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "67dc59adc4fd0fe0a115bbebd13967fe14d76e42bf900af99d82a474cd8f2722",
+      "mae_against_reference": 109.7247085571289,
+      "mae_against_previous": 54.575923919677734
+    },
+    {
+      "name": "05-accelerate.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "776de7fc5df1fcf5b6701aff5e3e6d484f0fdb003ffc72046afd227a5246d6ba",
+      "mae_against_reference": 111.16608428955078,
+      "mae_against_previous": 49.928489685058594
+    },
+    {
+      "name": "06-surprise.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "d4303e75b9e21efb333d69464e724e59326e25b44f4cf8539194491eb65f18b3",
+      "mae_against_reference": 111.76305389404297,
+      "mae_against_previous": 56.51491928100586
+    }
+  ],
+  "b": [
+    {
+      "name": "left-plant.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "e43f32cf81bdc6796192175a8c95a57f0832b0e990d33072569dc92720dcd2cb",
+      "mae_against_reference": 64.4710693359375,
+      "mae_against_previous": null
+    },
+    {
+      "name": "right-plant.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "835b7dfb5c0f80ee05566d130d4f5dc376588cccef15d6fa477d51d9e87de7da",
+      "mae_against_reference": 65.02464294433594,
+      "mae_against_previous": 28.78024673461914
+    },
+    {
+      "name": "airborne.png",
+      "resolution": [
+        320,
+        384
+      ],
+      "sha256": "e667ca7fe68e96dc5cf76d9a7ee41f81d728b355763a58fb4f6e63f73e1930a1",
+      "mae_against_reference": 64.2995834350586,
+      "mae_against_previous": 30.44752311706543
+    }
+  ],
+  "c": {
+    "stream": {
+      "index": 0,
+      "codec_name": "mjpeg",
+      "codec_long_name": "Motion JPEG",
+      "profile": "Baseline",
+      "codec_type": "video",
+      "codec_tag_string": "MJPG",
+      "codec_tag": "0x47504a4d",
+      "width": 256,
+      "height": 320,
+      "coded_width": 256,
+      "coded_height": 320,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "4:5",
+      "pix_fmt": "yuvj420p",
+      "level": -99,
+      "color_range": "pc",
+      "color_space": "bt470bg",
+      "chroma_location": "center",
+      "refs": 1,
+      "r_frame_rate": "8/1",
+      "avg_frame_rate": "8/1",
+      "time_base": "1/8",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 4,
+      "duration": "0.500000",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "4",
+      "nb_read_frames": "4",
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      }
+    },
+    "preview_sha256": "b0473a6e425e97e660bb49cdeb89b6eba038e0fb7a83b1e7e5de46477afec95d",
+    "frames": [
+      {
+        "name": "00.png",
+        "resolution": [
+          256,
+          320
+        ],
+        "sha256": "f0adf03bd832492dbff89c4a63349fd0226ed5f76eddcd592c3e5eccaf93f780",
+        "mae_against_reference": 68.1983871459961,
+        "mae_against_previous": null
+      },
+      {
+        "name": "01.png",
+        "resolution": [
+          256,
+          320
+        ],
+        "sha256": "3b95d13d33826d53d5f387ac7af4e2c40c3d3f319b51ea02db9fbaaf1a6c1762",
+        "mae_against_reference": 69.91575622558594,
+        "mae_against_previous": 52.20888900756836
+      },
+      {
+        "name": "02.png",
+        "resolution": [
+          256,
+          320
+        ],
+        "sha256": "02b26714def465705346de3fb5c944d57104b36a01a0b12190b4d332450a1fba",
+        "mae_against_reference": 64.87026977539062,
+        "mae_against_previous": 48.4243049621582
+      },
+      {
+        "name": "03.png",
+        "resolution": [
+          256,
+          320
+        ],
+        "sha256": "e9948a31f981d3ade22a4a9c7c75d46f0f1d78c648af824b67424dfc6789f6d7",
+        "mae_against_reference": 68.7037124633789,
+        "mae_against_previous": 36.97311782836914
+      }
+    ],
+    "native_avi_sha256": "7b36f39fb4dc939ed47d68506fb4fb9ab56b91e92d3170adf5529b9051145fd7"
+  }
+}

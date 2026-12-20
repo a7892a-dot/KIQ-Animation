@@ -1,0 +1,10 @@
+{
+  "wall_s": 146.4472457740012,
+  "cpu_s": 296.704168,
+  "mean_cores": 2.02601398498048,
+  "peak_sampled_cores": 3.035952795601674,
+  "peak_rss_bytes": 12220973056,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 300
+}

@@ -1,0 +1,26 @@
+{
+  "wall_s": 111.26718800399976,
+  "cpu_s": 436.435122,
+  "mean_cores": 3.9224063250732217,
+  "peak_sampled_cores": 4.6135534122707575,
+  "peak_rss_bytes": 3081822208,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 145,
+  "settings": {
+    "weights": "/workspace/kiq-gen-cpu/models/sd15.safetensors",
+    "vision_encoder_path": "/workspace/kiq-gen-cpu/models/clip_vision_h.safetensors",
+    "ip_adapter_path": "/workspace/kiq-gen-cpu/models/ip-adapter-plus_sd15.safetensors",
+    "input_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/inputs/reference-ip-square.png",
+    "negative_prompt": "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark",
+    "seed": 154901,
+    "width": 320,
+    "height": 384,
+    "steps": 10,
+    "cfg_scale": 5.8,
+    "method": "dpm++2m",
+    "scheduler": "karras",
+    "prompt": "right sneaker planted on the treadmill, left leg lifted behind, right arm back, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body",
+    "output_path": "/workspace/kiq-gen-cpu/repo/benchmarks/kiq-generative-ai-cpu/generated/a/03-right-plant.png"
+  }
+}
