@@ -1,0 +1,31 @@
+GPU: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+Rendering gym-run: 150 frame(s) at 1080×1920, 30 fps → png
+  frame 1/150
+  frame 8/150
+  frame 15/150
+  frame 21/150
+  frame 27/150
+  frame 32/150
+  frame 38/150
+  frame 44/150
+  frame 50/150
+  frame 56/150
+  frame 62/150
+  frame 68/150
+  frame 73/150
+  frame 78/150
+  frame 84/150
+  frame 89/150
+  frame 95/150
+  frame 100/150
+  frame 105/150
+  frame 111/150
+  frame 117/150
+  frame 122/150
+  frame 127/150
+  frame 133/150
+  frame 139/150
+  frame 145/150
+  frame 150/150
+Rendered with Chromium on ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+gym-run: 150 frame(s), 151 file(s) → /workspace/kiq-rigby-deps/full/frames.p8Pr9h/frame_0000.png

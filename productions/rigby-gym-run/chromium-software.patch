@@ -1,0 +1,17 @@
+diff --git a/src/cli/render.js b/src/cli/render.js
+index 14c0389..eaf080d 100644
+--- a/src/cli/render.js
++++ b/src/cli/render.js
+@@ -377,7 +377,11 @@ async function renderChromium(file, project, opts, { out, outIsDir, format }) {
+   let browser;
+   try {
+     try {
+-      browser = await chromium.launch({ args: GPU_ARGS });
++      const software = opts.allowSoftware && process.env.RIGBY_SOFTWARE_CHROMIUM === '1';
++      browser = await chromium.launch(software ? {
++        executablePath: process.env.RIGBY_CHROMIUM || '/usr/bin/chromium',
++        args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
++      } : { args: GPU_ARGS });
+     } catch (e) {
+       throw new ToolError(`Chromium could not start (${e.message.split('\n')[0]}). Run npx playwright install chromium.`);
+     }
