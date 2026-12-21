@@ -1,0 +1,57 @@
+Input #0, image2, from '/workspace/kiq-rigby-deps/v2-final/frames.xMEjRQ/frame_%04d.png':
+  Duration: 00:00:05.00, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 30 fps, 30 tbr, 30 tbn
+[aist#1:0/pcm_s16le @ 0x55e7c071d400] Guessed Channel Layout: stereo
+Input #1, wav, from 'soundtrack.wav':
+  Duration: 00:00:05.00, bitrate: 1536 kb/s
+  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (png (native) -> h264 (libx264))
+  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+[libx264 @ 0x55e7c0712400] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x55e7c0712400] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0x55e7c0712400] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'kiq-gym-run-v2.mp4':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn
+      Metadata:
+        encoder         : Lavc61.19.101 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 aac
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A
+frame=    4 fps=2.7 q=23.0 size=     256KiB time=00:00:00.06 bitrate=31462.9kbits/s speed=0.0442x
+frame=   19 fps=9.5 q=23.0 size=     768KiB time=00:00:00.56 bitrate=11103.2kbits/s speed=0.282x
+frame=   35 fps= 14 q=23.0 size=    1024KiB time=00:00:01.10 bitrate=7626.4kbits/s speed=0.438x
+frame=   45 fps= 15 q=23.0 size=    1280KiB time=00:00:01.43 bitrate=7315.9kbits/s speed=0.476x
+frame=   58 fps= 17 q=23.0 size=    1536KiB time=00:00:01.86 bitrate=6741.1kbits/s speed=0.532x
+frame=   72 fps= 18 q=23.0 size=    1792KiB time=00:00:02.33 bitrate=6291.6kbits/s speed=0.579x
+frame=   91 fps= 20 q=23.0 size=    2304KiB time=00:00:02.96 bitrate=6362.3kbits/s speed=0.655x
+frame=  112 fps= 22 q=23.0 size=    2816KiB time=N/A bitrate=N/A speed=N/A
+frame=  139 fps= 25 q=23.0 size=    3328KiB time=N/A bitrate=N/A speed=N/A
+[mp4 @ 0x55e7c0715e00] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x55e7c0715d00] video:3664KiB audio:131KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.177198%
+frame=  150 fps= 26 q=-1.0 Lsize=    3801KiB time=00:00:04.93 bitrate=6311.9kbits/s speed=0.859x
+[libx264 @ 0x55e7c0712400] frame I:1     Avg QP:13.54  size:393712
+[libx264 @ 0x55e7c0712400] frame P:42    Avg QP:15.42  size: 37233
+[libx264 @ 0x55e7c0712400] frame B:107   Avg QP:26.21  size: 16760
+[libx264 @ 0x55e7c0712400] consecutive B-frames:  3.3%  2.7%  6.0% 88.0%
+[libx264 @ 0x55e7c0712400] mb I  I16..4:  3.9% 44.4% 51.7%
+[libx264 @ 0x55e7c0712400] mb P  I16..4:  0.4%  0.8%  2.6%  P16..4:  5.8%  4.5%  4.8%  0.0%  0.0%    skip:81.1%
+[libx264 @ 0x55e7c0712400] mb B  I16..4:  0.1%  0.1%  0.5%  B16..8:  6.0%  4.7%  3.0%  direct: 0.8%  skip:84.7%  L0:42.2% L1:39.3% BI:18.6%
+[libx264 @ 0x55e7c0712400] 8x8 transform intra:27.0% inter:30.0%
+[libx264 @ 0x55e7c0712400] coded y,uvDC,uvAC intra: 77.5% 85.8% 79.4% inter: 5.3% 5.8% 4.4%
+[libx264 @ 0x55e7c0712400] i16 v,h,dc,p: 41% 46%  6%  7%
+[libx264 @ 0x55e7c0712400] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 25% 26%  4%  5%  4%  6%  3%  7%
+[libx264 @ 0x55e7c0712400] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 27% 14%  6%  7%  6%  9%  5%  7%
+[libx264 @ 0x55e7c0712400] i8c dc,h,v,p: 40% 34% 19%  7%
+[libx264 @ 0x55e7c0712400] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x55e7c0712400] ref P L0: 53.5%  7.9% 19.5% 19.2%
+[libx264 @ 0x55e7c0712400] ref B L0: 83.8%  9.9%  6.3%
+[libx264 @ 0x55e7c0712400] ref B L1: 94.7%  5.3%
+[libx264 @ 0x55e7c0712400] kb/s:6001.35
+[aac @ 0x55e7c0724ac0] Qavg: 893.700

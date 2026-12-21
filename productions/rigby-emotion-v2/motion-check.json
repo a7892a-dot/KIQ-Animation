@@ -1,0 +1,169 @@
+{
+  "contacts": [
+    {
+      "frame": 0,
+      "time": 0,
+      "side": "left"
+    },
+    {
+      "frame": 6,
+      "time": 0.2,
+      "side": "right"
+    },
+    {
+      "frame": 16,
+      "time": 0.5333333333333333,
+      "side": "left"
+    },
+    {
+      "frame": 25,
+      "time": 0.8333333333333334,
+      "side": "right"
+    },
+    {
+      "frame": 34,
+      "time": 1.1333333333333333,
+      "side": "left"
+    },
+    {
+      "frame": 42,
+      "time": 1.4,
+      "side": "right"
+    },
+    {
+      "frame": 49,
+      "time": 1.6333333333333333,
+      "side": "left"
+    },
+    {
+      "frame": 56,
+      "time": 1.8666666666666667,
+      "side": "right"
+    },
+    {
+      "frame": 62,
+      "time": 2.066666666666667,
+      "side": "left"
+    },
+    {
+      "frame": 68,
+      "time": 2.2666666666666666,
+      "side": "right"
+    },
+    {
+      "frame": 75,
+      "time": 2.5,
+      "side": "left"
+    },
+    {
+      "frame": 81,
+      "time": 2.7,
+      "side": "right"
+    },
+    {
+      "frame": 87,
+      "time": 2.9,
+      "side": "left"
+    },
+    {
+      "frame": 92,
+      "time": 3.066666666666667,
+      "side": "right"
+    },
+    {
+      "frame": 98,
+      "time": 3.2666666666666666,
+      "side": "left"
+    },
+    {
+      "frame": 104,
+      "time": 3.466666666666667,
+      "side": "right"
+    },
+    {
+      "frame": 109,
+      "time": 3.6333333333333333,
+      "side": "left"
+    },
+    {
+      "frame": 115,
+      "time": 3.8333333333333335,
+      "side": "right"
+    },
+    {
+      "frame": 120,
+      "time": 4,
+      "side": "left"
+    },
+    {
+      "frame": 126,
+      "time": 4.2,
+      "side": "right"
+    },
+    {
+      "frame": 134,
+      "time": 4.466666666666667,
+      "side": "left"
+    },
+    {
+      "frame": 145,
+      "time": 4.833333333333333,
+      "side": "right"
+    }
+  ],
+  "maxFootError": 2.5421149729252077e-13,
+  "leftPlants": 67,
+  "rightPlants": 66,
+  "frames": 150,
+  "fps": 30,
+  "presets": [
+    "평상시",
+    "자신만만함",
+    "즐거움",
+    "집중",
+    "당황",
+    "놀람",
+    "공포",
+    "힘겨움",
+    "분노",
+    "슬픔",
+    "지침",
+    "안도감"
+  ],
+  "face_control_bones": [
+    "eye-left",
+    "eye-right",
+    "pupil-left",
+    "pupil-right",
+    "brow-left",
+    "cheek-left",
+    "mouth-corner-left",
+    "brow-right",
+    "cheek-right",
+    "mouth-corner-right",
+    "jaw",
+    "head",
+    "antenna-base"
+  ],
+  "meshes": [
+    "rear_leg",
+    "far_arm",
+    "jacket",
+    "antenna",
+    "towel",
+    "near_arm",
+    "front_leg",
+    "mouth-shape"
+  ],
+  "ik": [
+    "near_arm-bend",
+    "far_arm-bend",
+    "front_leg-bend",
+    "rear_leg-bend"
+  ],
+  "camera": {
+    "x": 533,
+    "y": 1010,
+    "scale": 0.94
+  }
+}

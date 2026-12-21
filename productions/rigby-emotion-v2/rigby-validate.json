@@ -1,0 +1,16 @@
+{
+  "file": "/workspace/kiq-rigby-v2/productions/rigby-emotion-v2/kiq-gym-run-v2.rigby",
+  "format": "rigby",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "Writing skeleton JSON 4.3 and reading it back does not reproduce the data exactly.",
+    "Binary .skel export is not possible: IK softness, compress, stretch or uniform ('front_leg-bend') is not supported in .skel files yet; use skeleton JSON for this skeleton"
+  ],
+  "checks": {
+    "structure": "ok",
+    "images": "ok",
+    "jsonRoundTrip": "changed",
+    "binaryExport": "IK softness, compress, stretch or uniform ('front_leg-bend') is not supported in .skel files yet; use skeleton JSON for this skeleton"
+  }
+}
