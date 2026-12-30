@@ -1,0 +1,154 @@
+/workspace/kiq-gen-cpu/tools/sd-cpu-release/sd-cli -M dgl --script /workspace/kiq-cpu-final-quality/benchmarks/kiq-cpu-final-quality/cpu-generation.dgl --backend cpu --params-backend cpu -t 4 --verbose
+load_backend: loaded CPU backend from /workspace/kiq-gen-cpu/tools/sd-cpu-release/libggml-cpu-zen4.so
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] Detected model family: SD 1.x (sd15.safetensors) --- component_sources.cpp:66
+[V] Initializing backend: CPU --- ggml_extend_backend.cpp:562
+[I] loading 1/1145 tensors from /workspace/kiq-gen-cpu/models/sd15.safetensors --- model_loader.cpp:1256
+
+  |##################################################| 1/1 -   0.38MB/s
+[I] loading tensors completed, taking 0.01s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] loaded alphas_cumprod from model file --- dit.cpp:138
+[V] unet: in_channels = 4, out_channels = 4, model_channels = 320, time_embed_dim = 1280, context_dim = 768, adm_in_channels = 2816, num_res_blocks = 2, tiny_unet = false --- unet.hpp:132
+[I] flash attention auto: CPU -> on (CPU) --- flash_attn.cpp:74
+[I] conv2d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] conv3d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] Diffusion model weights: 2155.33 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] Conditioner model weights: 469.44 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[V] vae decoder: ch = 128 --- auto_encoder_kl.hpp:529
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/clip_vision_h.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] CLIP vision weights: 2409.75 MiB --- model_runtime.cpp:513
+[V] parse '/workspace/kiq-gen-cpu/models/ip-adapter-plus_sd15.safetensors' using safetensors format, prefix = '' --- model_loader.cpp:230
+[I] IP-Adapter weights: 93.69 MiB --- model_runtime.cpp:513
+[V] auto-fit plan: 5 models, 8 phases, 31949.55 MiB RAM for weights --- run_plan.cpp:76
+[V]   load_unet: 2155.33 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   load_text_encoder: 469.44 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   load_vae: 159.68 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   load_vision_encoder: 2409.75 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   ip_adapter::load: 93.69 MiB params, compute CPU, params CPU --- run_plan.cpp:84
+[V]   phase encode_vision: load_vision_encoder --- run_plan.cpp:97
+[V]   phase ip_adapter::project: ip_adapter::load --- run_plan.cpp:97
+[V]   phase encode_vision: load_vision_encoder --- run_plan.cpp:97
+[V]   phase ip_adapter::project: ip_adapter::load --- run_plan.cpp:97
+[V]   phase ip_adapter::apply: load_text_encoder --- run_plan.cpp:97
+[V]   phase ip_adapter::apply: load_text_encoder --- run_plan.cpp:97
+[V]   phase sample: load_unet, ip_adapter::load --- run_plan.cpp:97
+[V]   phase vae_decode: load_vae --- run_plan.cpp:97
+[V] clip_vision build cached graph cut plan done (taking 2 ms) --- ggml_graph_cut.cpp:693
+[I] loading 517/521 tensors from /workspace/kiq-gen-cpu/models/clip_vision_h.safetensors --- model_loader.cpp:1256
+
+  |#                                                 |   3/517 -   4.88MB/s
+  |#####                                             |  51/517 - 829.96MB/s
+  |#########                                         |  91/517 - 821.68MB/s
+  |#############                                     | 127/517 - 881.25MB/s
+  |#################                                 | 171/517 - 879.91MB/s
+  |#####################                             | 211/517 - 916.54MB/s
+  |#########################                         | 251/517 - 898.61MB/s
+  |#############################                     | 291/517 - 922.09MB/s
+  |#################################                 | 337/517 - 943.64MB/s
+  |######################################            | 383/517 - 960.40MB/s
+  |##########################################        | 433/517 - 980.06MB/s
+  |###############################################   | 481/517 - 993.32MB/s
+  |##################################################| 517/517 - 1001.74MB/s
+[I] loading tensors completed, taking 2.40s (read: 2.38s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] weight residency prepared params backend buffers (2404.74 MB, 517 tensors, 1 blocks, RAM) on CPU --- residency.cpp:397
+[V] model prefetch: queued 93.69 MiB in 1 batch for phase 2 (14754.30 MiB budget) --- prefetcher.cpp:186
+[V] clip_vision compute buffer size: 10.88 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 10.88 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_vision completed in 6.61 s --- executor.cpp:22
+[V] ip_adapter build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 2 summary: queued 93.69 MiB, completed 93.69 MiB, incomplete 0.00 MiB --- prefetcher.cpp:210
+[V] model prefetch: queued 5.01 MiB in 1 batch for phase 3 (14702.82 MiB budget) --- prefetcher.cpp:186
+[V] ip_adapter compute buffer size: 5.21 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 5.21 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] ip_adapter::project completed in 36.07 ms --- executor.cpp:22
+[V] model prefetch: phase 3 summary: queued 5.01 MiB, completed 5.01 MiB, incomplete 0.00 MiB --- prefetcher.cpp:210
+[V] clip_vision compute buffer size: 10.88 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 10.88 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_vision completed in 3.84 s --- executor.cpp:22
+[V] model prefetch: queued 469.44 MiB in 1 batch for phase 5 (15894.93 MiB budget) --- prefetcher.cpp:186
+[V] ip_adapter compute buffer size: 5.21 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 5.21 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] ip_adapter::project completed in 66.90 ms --- executor.cpp:22
+[V] parse 'left sneaker planted on the treadmill, right leg lifted behind, left arm back, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body' to [['left sneaker planted on the treadmill, right leg lifted behind, left arm back, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body', 1], ] --- conditioner.hpp:260
+[V] split prompt "left sneaker planted on the treadmill, right leg lifted behind, left arm back, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body" to 64 tokens ["left</w>", "sneaker</w>", "planted</w>", "on</w>", "the</w>", "treadmill</w>", ",</w>", "right</w>", "leg</w>", "lifted</w>", "behind</w>", ",</w>", "left</w>", "arm</w>", "back</w>", ",</w>", "single</w>", "cheerful</w>", "cy", "an</w>", "pear</w>", "shaped</w>", "mascot</w>", ",</w>", "large</w>", "and</w>", "smaller</w>", "round</w>", "white</w>", "eyes</w>", ",</w>", "yellow</w>", "cheeks</w>", ",</w>", "til", "ted</w>", "yellow</w>", "ball</w>", "antenna</w>", ",</w>", "blue</w>", "track</w>", "top</w>", ",</w>", "blue</w>", "white</w>", "headband</w>", ",</w>", "blue</w>", "white</w>", "sneakers</w>", ",</w>", "cartoon</w>", "2</w>", "d</w>", "ink</w>", "outlines</w>", ",</w>", "sunny</w>", "gym</w>", "treadmill</w>", ",</w>", "full</w>", "body</w>", ] --- bpe_tokenizer.cpp:245
+[V] clip build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 5 summary: queued 469.44 MiB, completed 0.00 MiB, incomplete 469.44 MiB --- prefetcher.cpp:210
+[V] model prefetch: queued 2155.33 MiB in 16 batches for phase 7 (15661.21 MiB budget) --- prefetcher.cpp:186
+[V] clip compute buffer size: 1.42 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] conditioning cache stored (1/4) --- conditioning_cache.h:131
+[V] free compute buffer: 1.42 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_prompt completed in 322.73 ms --- executor.cpp:22
+[V] parse 'duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark' to [['duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark', 1], ] --- conditioner.hpp:260
+[V] split prompt "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark" to 23 tokens ["duplic", "ate</w>", "mascot</w>", ",</w>", "two</w>", "anten", "nae</w>", ",</w>", "extra</w>", "limbs</w>", ",</w>", "missing</w>", "legs</w>", ",</w>", "realistic</w>", "human</w>", ",</w>", "blurry</w>", ",</w>", "text</w>", ",</w>", "water", "mark</w>", ] --- bpe_tokenizer.cpp:245
+[V] clip compute buffer size: 1.42 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] conditioning cache stored (2/4) --- conditioning_cache.h:131
+[V] free compute buffer: 1.42 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] encode_prompt completed in 189.10 ms --- executor.cpp:22
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[I] get_sigmas with Karras scheduler --- denoiser.hpp:1135
+[I] sampling started: method=dpm++2m, steps=30 --- sampling.cpp:59
+[V] ip_adapter build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 7 summary: queued 2155.33 MiB, completed 248.00 MiB, incomplete 1907.33 MiB --- prefetcher.cpp:210
+[V] model prefetch: queued 94.47 MiB in 1 batch for phase 8 (15095.18 MiB budget) --- prefetcher.cpp:186
+[V] ip_adapter compute buffer size: 1.57 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 1.57 MB(RAM) on CPU --- compute_workspace.cpp:400
+[V] unet build cached graph cut plan done (taking 2 ms) --- ggml_graph_cut.cpp:693
+[I] loading 432/1145 tensors from /workspace/kiq-gen-cpu/models/sd15.safetensors --- model_loader.cpp:1256
+
+  |#                                                 |   1/432 -   0.00MB/s
+  |######                                            |  50/432 -   2.81GB/s
+  |###################                               | 160/432 -   2.72GB/s
+  |##########################                        | 219/432 -   2.86GB/s
+  |###################################               | 298/432 -   2.91GB/s
+  |##################################################| 432/432 -   2.61GB/s
+[I] loading tensors completed, taking 1.01s (read: 0.33s, memcpy: 0.00s, convert: 0.56s, copy_to_backend: 0.00s) --- model_loader.cpp:1520
+[V] weight residency prepared params backend buffers (1783.33 MB, 432 tensors, 1 blocks, RAM) on CPU --- residency.cpp:397
+[V] unet compute buffer size: 124.59 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] ip_adapter compute buffer size: 1.57 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 1.57 MB(RAM) on CPU --- compute_workspace.cpp:400
+
+  |=>                                                |  1/30 -  19.58s/it - ETA 09:27
+  |===>                                              |  2/30 -  18.63s/it - ETA 08:54
+  |=====>                                            |  3/30 -  18.19s/it - ETA 08:27
+  |======>                                           |  4/30 -  18.65s/it - ETA 08:07
+  |========>                                         |  5/30 -  18.51s/it - ETA 07:47
+  |==========>                                       |  6/30 -  17.31s/it - ETA 07:23
+  |===========>                                      |  7/30 -  17.64s/it - ETA 07:02
+  |=============>                                    |  8/30 -  19.00s/it - ETA 06:45
+  |===============>                                  |  9/30 -  19.02s/it - ETA 06:28
+  |================>                                 | 10/30 -  17.69s/it - ETA 06:08
+  |==================>                               | 11/30 -  19.92s/it - ETA 05:52
+  |====================>                             | 12/30 -  18.48s/it - ETA 05:33
+  |=====================>                            | 13/30 -  15.61s/it - ETA 05:11
+  |=======================>                          | 14/30 -  14.71s/it - ETA 04:49
+  |=========================>                        | 15/30 -  15.91s/it - ETA 04:28
+  |==========================>                       | 16/30 -  14.70s/it - ETA 04:08
+  |============================>                     | 17/30 -  15.26s/it - ETA 03:48
+  |==============================>                   | 18/30 -  16.46s/it - ETA 03:30
+  |===============================>                  | 19/30 -  16.29s/it - ETA 03:11
+  |=================================>                | 20/30 -  15.43s/it - ETA 02:53
+  |===================================>              | 21/30 -  16.39s/it - ETA 02:35
+  |====================================>             | 22/30 -  15.33s/it - ETA 02:17
+  |======================================>           | 23/30 -  18.86s/it - ETA 02:01
+  |========================================>         | 24/30 -  18.51s/it - ETA 01:44
+  |=========================================>        | 25/30 -  17.33s/it - ETA 01:26
+  |===========================================>      | 26/30 -  17.75s/it - ETA 01:09
+  |=============================================>    | 27/30 -  17.91s/it - ETA 00:52
+  |==============================================>   | 28/30 -  19.70s/it - ETA 00:34
+  |================================================> | 29/30 -  22.23s/it - ETA 00:17
+  |==================================================| 30/30 -  22.45s/it
+[V] free compute buffer: 124.59 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] sample completed in 533.45 s --- executor.cpp:22
+[V] vae build cached graph cut plan done (taking 0 ms) --- ggml_graph_cut.cpp:693
+[V] model prefetch: phase 8 summary: queued 94.47 MiB, completed 94.47 MiB, incomplete 0.00 MiB --- prefetcher.cpp:210
+[V] vae compute buffer size: 1664.06 MB(RAM) on CPU (peak across 1 segment) --- execution_engine.cpp:969
+[V] free compute buffer: 1664.06 MB(RAM) on CPU --- compute_workspace.cpp:400
+[I] vae_decode completed in 41.25 s --- executor.cpp:22
+[I] DGL execution completed in 586.55 s --- executor.cpp:22
+[I] output_path: /workspace/kiq-cpu-final-quality/benchmarks/kiq-cpu-final-quality/kiq-left-landing-512.png --- dgl.cpp:383
+[V] Result: dict, tensors: 1 --- dgl.cpp:387
+[V]   output_path --- dgl.cpp:389

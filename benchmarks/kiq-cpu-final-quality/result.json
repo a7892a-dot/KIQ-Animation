@@ -1,0 +1,59 @@
+{
+  "baseline_commit": "b1f6841f3f86ba68fbfdaf4bba64cbeb7ce0523d",
+  "sd_cpp_commit": "f5917dd27b6297f65683d1d8aaabf1990dc21e60",
+  "sd_cpp_binary_sha256": "ff31febdd894467201f95291efca38204ef1d6172ad3e7e11567c7abc8dd9036",
+  "cpu_max": "400000 100000",
+  "memory_max_bytes": 34359738368,
+  "device_inventory": "load_backend: loaded CPU backend from /workspace/kiq-gen-cpu/tools/sd-cpu-release/libggml-cpu-zen4.so\nCPU\tAMD EPYC 9V74 80-Core Processor\n",
+  "inputs": {
+    "benchmarks/kiq-generative-ai-cpu/inputs/reference-ip-square.png": "11ef073b7bd23d8bfdb23f18d440f7d60a0c076b516b9c9a27be62ec8adbadd6",
+    "originals/01_KIQ_master_treadmill.png": "f66a0464118c46496b57df94807e77e244f821f48cb29f9e85bafae2b5c7056d",
+    "benchmarks/kiq-generative-ai-cpu/generated/a/02-left-plant.png": "e6312503839c129bf16fd794cf72fe5cd62d7b5bf8c021c17de9bf04c411c5b4",
+    "benchmarks/kiq-generative-ai-cpu/evidence/a-02-left-plant.json": "0ab22ad0ce81ab54cdd6014930f0c2780f54adb2c1c731d9fcd5e93c271e8c3c"
+  },
+  "models": {
+    "sd15.safetensors": {
+      "size": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa"
+    },
+    "clip_vision_h.safetensors": {
+      "size": 2528373448,
+      "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030"
+    },
+    "ip-adapter-plus_sd15.safetensors": {
+      "size": 98183288,
+      "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996"
+    }
+  },
+  "settings": {
+    "weights": "/workspace/kiq-gen-cpu/models/sd15.safetensors",
+    "vision_encoder_path": "/workspace/kiq-gen-cpu/models/clip_vision_h.safetensors",
+    "ip_adapter_path": "/workspace/kiq-gen-cpu/models/ip-adapter-plus_sd15.safetensors",
+    "input_path": "/workspace/kiq-cpu-final-quality/benchmarks/kiq-generative-ai-cpu/inputs/reference-ip-square.png",
+    "negative_prompt": "duplicate mascot, two antennae, extra limbs, missing legs, realistic human, blurry, text, watermark",
+    "seed": 154901,
+    "width": 512,
+    "height": 512,
+    "steps": 30,
+    "cfg_scale": 5.8,
+    "method": "dpm++2m",
+    "scheduler": "karras",
+    "prompt": "left sneaker planted on the treadmill, right leg lifted behind, left arm back, single cheerful cyan pear shaped mascot, large and smaller round white eyes, yellow cheeks, tilted yellow ball antenna, blue track top, blue white headband, blue white sneakers, cartoon 2D ink outlines, sunny gym treadmill, full body",
+    "output_path": "/workspace/kiq-cpu-final-quality/benchmarks/kiq-cpu-final-quality/kiq-left-landing-512.png"
+  },
+  "runtime": {
+    "wall_s": 586.6178491950013,
+    "cpu_s": 2321.496408,
+    "mean_cores": 3.957425453701626,
+    "peak_sampled_cores": 5.078488112491989,
+    "peak_rss_bytes": 3093483520,
+    "exit_code": 0,
+    "timed_out": false,
+    "timeout_s": 1200
+  },
+  "output": {
+    "filename": "kiq-left-landing-512.png",
+    "size": 467015,
+    "sha256": "6dc78adc3b235c681d5a2bcb0a4faffe767f7945329b7daf8749bfa261f43475"
+  }
+}
